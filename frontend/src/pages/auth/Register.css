@@ -1,0 +1,123 @@
+.nexa-auth-page {
+    min-height: 85vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 45px 20px;
+    background: #f5f6fa;
+}
+
+.nexa-auth-card {
+    width: 100%;
+    max-width: 460px;
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 14px;
+    box-shadow: 0 8px 35px rgba(0, 0, 0, 0.08);
+}
+
+.nexa-auth-logo {
+    text-align: center;
+    color: #e85d04;
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.nexa-auth-card h2 {
+    text-align: center;
+    color: #222;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.nexa-auth-subtitle {
+    text-align: center;
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 28px;
+}
+
+.nexa-auth-field {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    padding: 0 14px;
+    margin-bottom: 17px;
+    height: 52px;
+    color: #777;
+}
+
+.nexa-auth-field:focus-within {
+    border-color: #e85d04;
+}
+
+.nexa-auth-field input {
+    border: none;
+    outline: none;
+    width: 100%;
+    height: 100%;
+    font-size: 14px;
+    background: transparent;
+}
+
+.nexa-auth-button {
+    width: 100%;
+    border: none;
+    border-radius: 7px;
+    padding: 14px;
+    margin-top: 8px;
+    background: #e85d04;
+    color: white;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.nexa-auth-button:hover {
+    background: #c94d00;
+}
+
+.nexa-auth-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.nexa-auth-footer {
+    text-align: center;
+    margin-top: 24px;
+    color: #666;
+    font-size: 14px;
+}
+
+.nexa-auth-footer a {
+    color: #e85d04;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.nexa-auth-error,
+.nexa-auth-success {
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    font-size: 14px;
+}
+
+.nexa-auth-error {
+    background: #ffe5e5;
+    color: #b42318;
+}
+
+.nexa-auth-success {
+    background: #e4f7e9;
+    color: #187a36;
+}
+
+@media (max-width: 480px) {
+    .nexa-auth-card {
+        padding: 28px 20px;
+    }
+}

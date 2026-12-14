@@ -1,0 +1,142 @@
+.my-orders {
+    max-width: 1100px;
+    margin: 45px auto;
+    padding: 25px;
+    min-height: 60vh;
+}
+
+.my-orders-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.my-orders-header h1 {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.my-orders-header p {
+    color: #777;
+}
+
+.my-orders-header>svg {
+    font-size: 38px;
+    color: #d49b32;
+}
+
+.orders-empty {
+    text-align: center;
+    padding: 65px 20px;
+    background: #f8f8f8;
+    border-radius: 12px;
+}
+
+.orders-empty svg {
+    font-size: 45px;
+    color: #d49b32;
+}
+
+.orders-empty a {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 25px;
+    background: #171717;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.customer-order-card {
+    border: 1px solid #e5e5e5;
+    border-radius: 12px;
+    padding: 22px;
+    margin-bottom: 18px;
+}
+
+.customer-order-top,
+.customer-order-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.customer-order-top span {
+    display: block;
+    color: #777;
+    font-size: 13px;
+}
+
+.order-status {
+    padding: 7px 13px;
+    border-radius: 20px;
+    text-transform: capitalize;
+    background: #fff2d5;
+    color: #9a6900 !important;
+}
+
+.order-status.delivered {
+    background: #dff7e8;
+    color: #168044 !important;
+}
+
+.order-status.cancelled {
+    background: #ffe2e2;
+    color: #c62828 !important;
+}
+
+.customer-order-info {
+    margin-top: 22px;
+    padding: 15px 0;
+    border-top: 1px solid #eee;
+    border-bottom: 1px solid #eee;
+}
+
+.customer-order-info p {
+    color: #666;
+}
+
+.customer-order-info svg {
+    margin-right: 6px;
+}
+
+.customer-order-products {
+    margin-top: 15px;
+    color: #555;
+}
+
+.orders-error {
+    color: #c62828;
+}
+
+@media (max-width: 600px) {
+    .my-orders {
+        padding: 15px;
+    }
+
+    .my-orders-header h1 {
+        font-size: 24px;
+    }
+}
+.customer-order-details-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    margin-top: 20px;
+    padding: 11px 20px;
+    background: #2563eb;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: background 0.3s ease;
+}
+
+.customer-order-details-link:hover {
+    background: #1d4ed8;
+    color: #ffffff;
+}
