@@ -22,7 +22,7 @@ import {
 import { useAuth } from "../../context/AuthContext";
 import "./AdminDashboard.css";
 
-const API_URL = "http://localhost:5000/api";
+const API_URL = "https://nexa-ecommerce.onrender.com/api";
 
 function getLocalDateKey(date) {
   const year = date.getFullYear();

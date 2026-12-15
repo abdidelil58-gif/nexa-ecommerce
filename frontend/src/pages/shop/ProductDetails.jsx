@@ -61,7 +61,7 @@ function ProductDetails() {
         setProductError("");
 
         const response = await fetch(
-          `http://localhost:5000/api/products/${id}`
+          `https://nexa-ecommerce.onrender.com/api/products/${id}`
         );
 
         const data = await response.json();
@@ -86,7 +86,7 @@ function ProductDetails() {
     const fetchAllProducts = async () => {
       try {
         const response = await fetch(
-          "http://localhost:5000/api/products"
+          "https://nexa-ecommerce.onrender.com/api/products"
         );
 
         if (!response.ok) return;

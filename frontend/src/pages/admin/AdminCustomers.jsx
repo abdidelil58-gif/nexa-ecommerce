@@ -11,7 +11,7 @@ import {
 import { useAuth } from "../../context/AuthContext";
 import "./AdminCustomers.css";
 
-const API_URL = "http://localhost:5000/api/customers";
+const API_URL = "https://nexa-ecommerce.onrender.com/api/customers";
 
 function AdminCustomers() {
   const { token } = useAuth();

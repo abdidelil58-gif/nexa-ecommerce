@@ -7,7 +7,7 @@ import {
 
 const AuthContext = createContext(null);
 
-const API_URL = "http://localhost:5000/api/auth";
+const API_URL = "https://nexa-ecommerce.onrender.com/api/auth";
 
 export function AuthProvider({ children }) {
   const [customer, setCustomer] = useState(() => {

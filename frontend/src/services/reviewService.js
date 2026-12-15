@@ -1,7 +1,7 @@
 
 import axios from "axios";
 
-const API_URL = "http://localhost:5000/api/reviews";
+const API_URL = "https://nexa-ecommerce.onrender.com/api/reviews";
 
 const getAuthHeaders = () => ({
   Authorization: `Bearer ${localStorage.getItem("nexa-token")}`

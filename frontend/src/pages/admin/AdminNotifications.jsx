@@ -13,7 +13,7 @@ import {
 
 import "./AdminNotifications.css";
 
-const API_URL = "http://localhost:5000/api/notifications";
+const API_URL = "https://nexa-ecommerce.onrender.com/api/notifications";
 
 function AdminNotifications() {
   const [notifications, setNotifications] = useState([]);

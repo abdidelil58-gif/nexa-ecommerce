@@ -16,7 +16,7 @@ function FeaturedProducts() {
         setError("");
 
         const response = await fetch(
-          "http://localhost:5000/api/products"
+          "https://nexa-ecommerce.onrender.com/api/products"
         );
 
         if (!response.ok) {
@@ -32,7 +32,7 @@ function FeaturedProducts() {
           featured.map(async (product) => {
             try {
               const reviewResponse = await fetch(
-                `http://localhost:5000/api/reviews/${product.id}`
+                `https://nexa-ecommerce.onrender.com/api/reviews/${product.id}`
               );
 
               if (!reviewResponse.ok) {

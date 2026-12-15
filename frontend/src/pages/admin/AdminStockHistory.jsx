@@ -3,7 +3,7 @@ import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import "./AdminStockHistory.css";
 
-const API_URL = "http://localhost:5000/api/products/inventory/history";
+const API_URL = "https://nexa-ecommerce.onrender.com/api/products/inventory/history";
 
 function AdminStockHistory() {
   const [movements, setMovements] = useState([]);

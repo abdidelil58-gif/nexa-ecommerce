@@ -17,7 +17,7 @@ import {
 
 import "./AdminOrders.css";
 
-const API_URL = "http://localhost:5000/api/orders";
+const API_URL = "https://nexa-ecommerce.onrender.com/api/orders";
 
 const getAuthHeaders = (includeContentType = false) => ({
   ...(includeContentType && {

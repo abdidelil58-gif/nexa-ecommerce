@@ -14,7 +14,7 @@ import {
 
 import "./OrderDetails.css";
 
-const API_URL = "http://localhost:5000/api/orders";
+const API_URL = "https://nexa-ecommerce.onrender.com/api/orders";
 
 function OrderDetails() {
   const { id } = useParams();

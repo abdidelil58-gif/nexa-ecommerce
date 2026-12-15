@@ -17,7 +17,7 @@ import {
 import { useAuth } from "../../context/AuthContext";
 import "./AdminProducts.css";
 
-const API_URL = "http://localhost:5000/api/products";
+const API_URL = "https://nexa-ecommerce.onrender.com/api/products";
 const LOW_STOCK_LIMIT = 5;
 
 const emptyForm = {

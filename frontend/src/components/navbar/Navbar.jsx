@@ -39,7 +39,7 @@ function Navbar() {
     const fetchNotifications = async () => {
       try {
         const response = await fetch(
-          "http://localhost:5000/api/notifications",
+          "https://nexa-ecommerce.onrender.com/api/notifications",
           {
             headers: {
               Authorization: `Bearer ${token}`

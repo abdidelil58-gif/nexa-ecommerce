@@ -4,7 +4,7 @@ import { FaStar, FaTrash, FaCommentDots } from "react-icons/fa";
 import { useAuth } from "../../context/AuthContext";
 import "./AdminReviews.css";
 
-const API_URL = "http://localhost:5000/api/reviews";
+const API_URL = "https://nexa-ecommerce.onrender.com/api/reviews";
 
 function AdminReviews() {
   const { token } = useAuth();
