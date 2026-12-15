@@ -17,7 +17,6 @@ function Register() {
   });
 
   const [error, setError] = useState("");
-  const [success, setSuccess] = useState("");
 
   const handleChange = (e) => {
     setFormData({
@@ -29,17 +28,12 @@ function Register() {
   const handleSubmit = async (e) => {
     e.preventDefault();
     setError("");
-    setSuccess("");
 
     try {
       await register(formData);
-      setSuccess("Account created successfully!");
-
-      setTimeout(() => {
-        navigate("/");
-      }, 1000);
+      navigate("/account", { replace: true });
     } catch (err) {
-      setError(err.message);
+      setError(err.message || "Registration failed. Please try again.");
     }
   };
 
@@ -49,12 +43,12 @@ function Register() {
         <div className="nexa-auth-logo">NEXA</div>
 
         <h2>Create Account</h2>
+
         <p className="nexa-auth-subtitle">
           Join Nexa and enjoy your shopping experience.
         </p>
 
         {error && <div className="nexa-auth-error">{error}</div>}
-        {success && <div className="nexa-auth-success">{success}</div>}
 
         <form onSubmit={handleSubmit}>
           <div className="nexa-auth-field">

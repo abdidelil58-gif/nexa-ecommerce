@@ -24,6 +24,12 @@ function Navbar() {
   const isAdmin =
     isAuthenticated && customer?.role === "admin";
 
+  const accountPath = isAdmin
+    ? "/admin"
+    : isAuthenticated
+      ? "/account"
+      : "/login";
+
   useEffect(() => {
     if (!isAdmin || !token) {
       setUnreadCount(0);
@@ -44,7 +50,6 @@ function Navbar() {
         if (!response.ok) return;
 
         const data = await response.json();
-
         setUnreadCount(data.unreadCount || 0);
       } catch (error) {
         console.error("Notification count error:", error);
@@ -101,7 +106,11 @@ function Navbar() {
             </Link>
           )}
 
-          <Link to="/login" aria-label="Account">
+          <Link
+            to={accountPath}
+            aria-label="Account"
+            title="My Account"
+          >
             <FaUser />
           </Link>
 
